@@ -44,7 +44,7 @@ function App() {
               View Projects
             </a>
 
-            <a href="/Sagar_Avudari.pdf" className="btn secondary-btn" download>
+            <a href="/Sagar_Avudari_HCL.pdf" className="btn secondary-btn" download>
               Download Resume
             </a>
             
